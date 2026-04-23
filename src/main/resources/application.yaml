@@ -1,0 +1,36 @@
+spring:
+  application:
+    name: reports-orq-api
+  datasource:
+    url: jdbc:postgresql://localhost:5432/postgres
+    username: postgres
+    password: Addiel123
+    driver-class-name: org.postgresql.Driver
+    jpa:
+      hibernate:
+        ddl-auto: update
+      show-sql: true
+      properties:
+        hibernate:
+          dialect: org.hibernate.dialect.PostgreSQLDialect
+
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: ${MAIL_USERNAME}
+    password: ${MAIL_PASSWORD}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+            required: true
+
+app:
+  correos:
+    features:
+      - "e_lggutierrez@bancoppel.com"
+      - "e_gmrico@bancoppel.com"
+      - "e_dalvarez@bancoppel.com"
+      - "e_ashernandez@bancoppel.com"

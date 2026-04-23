@@ -1,0 +1,119 @@
+<!-- Created with Jaspersoft Studio version 7.0.3.final using JasperReports Library version 7.0.3-41034ca841d452f3305ba55b9042260aaa1ab5dd  -->
+<jasperReport name="ReporteConsultas" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20">
+    <style name="Table_TH" mode="Opaque" backcolor="#F0F8FF">
+        <box>
+            <pen lineWidth="0.5" lineColor="#000000"/>
+        </box>
+    </style>
+    <style name="Table_CH" mode="Opaque" backcolor="#BFE1FF">
+        <box>
+            <pen lineWidth="0.5" lineColor="#000000"/>
+        </box>
+    </style>
+    <style name="Table_TD" mode="Opaque" backcolor="#FFFFFF">
+        <box>
+            <pen lineWidth="0.5" lineColor="#000000"/>
+        </box>
+    </style>
+
+    <field name="fecha" class="java.lang.String"/>
+    <field name="solicitadas" class="java.lang.Integer"/>
+    <field name="efectuadas" class="java.lang.Integer"/>
+    <field name="correctas" class="java.lang.Integer"/>
+    <field name="status200" class="java.lang.Integer"/>
+    <field name="status204" class="java.lang.Integer"/>
+
+    <title>
+        <band height="50">
+            <staticText >
+                <reportElement x="0" y="10" width="555" height="30"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font size="16" isBold="true"/>
+                </textElement>
+                <text><![CDATA[Reporte de consulta proveedores]]></text>
+            </staticText>
+        </band>
+    </title>
+
+    <columnHeader>
+        <band height="30">
+            <staticText >
+                <reportElement style="Table_CH" x="0" y="0" width="90" height="30"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font isBold="true"/>
+                </textElement>
+                <text><![CDATA[Fecha]]></text>
+            </staticText>
+            <staticText >
+                <reportElement style="Table_CH" x="90" y="0" width="90" height="30"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font isBold="true"/>
+                </textElement>
+                <text><![CDATA[Solicitadas]]></text>
+            </staticText>
+            <staticText>
+                <reportElement style="Table_CH" x="180" y="0" width="90" height="30"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font isBold="true"/>
+                </textElement>
+                <text><![CDATA[Efectuadas]]></text>
+            </staticText>
+            <staticText >
+                <reportElement style="Table_CH" x="270" y="0" width="95" height="30"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font isBold="true"/>
+                </textElement>
+                <text><![CDATA[Correctas]]></text>
+            </staticText>
+            <staticText >
+                <reportElement style="Table_CH" x="365" y="0" width="95" height="30"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font isBold="true"/>
+                </textElement>
+                <text><![CDATA[Status 200]]></text>
+            </staticText>
+            <staticText >
+                <reportElement style="Table_CH" x="460" y="0" width="95" height="30"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle">
+                    <font isBold="true"/>
+                </textElement>
+                <text><![CDATA[Status 204]]></text>
+            </staticText>
+        </band>
+    </columnHeader>
+
+    <detail>
+        <band height="20">
+            <textField >
+                <reportElement style="Table_TD" x="0" y="0" width="90" height="20"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"/>
+                <textFieldExpression><![CDATA[$F{fecha}]]></textFieldExpression>
+            </textField>
+            <textField >
+                <reportElement style="Table_TD" x="90" y="0" width="90" height="20"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"/>
+                <textFieldExpression><![CDATA[$F{solicitadas}]]></textFieldExpression>
+            </textField>
+            <textField >
+                <reportElement style="Table_TD" x="180" y="0" width="90" height="20"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"/>
+                <textFieldExpression><![CDATA[$F{efectuadas}]]></textFieldExpression>
+            </textField>
+            <textField >
+                <reportElement style="Table_TD" x="270" y="0" width="95" height="20"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"/>
+                <textFieldExpression><![CDATA[$F{correctas}]]></textFieldExpression>
+            </textField>
+            <textField >
+                <reportElement style="Table_TD" x="365" y="0" width="95" height="20"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"/>
+                <textFieldExpression><![CDATA[$F{status200}]]></textFieldExpression>
+            </textField>
+            <textField >
+                <reportElement style="Table_TD" x="460" y="0" width="95" height="20"/>
+                <textElement textAlignment="Center" verticalAlignment="Middle"/>
+                <textFieldExpression><![CDATA[$F{status204}]]></textFieldExpression>
+            </textField>
+        </band>
+    </detail>
+</jasperReport>
